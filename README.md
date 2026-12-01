@@ -1,6 +1,6 @@
 # Salut, sunt Alex
 
-Construiesc software care rulează în lumea reală: un robot FTC care își găsește singur mingea, platforma de bilete pentru evenimentele clubului Interact Sf. Sava și o aplicație AI de pregătire pentru examene premiată la Olimpiada Națională de Creație și Inovație Digitală.
+Construiesc software care rulează în lumea reală: un robot FTC care își găsește singur mingea, platforma de bilete pentru evenimentele clubului Interact Sf. Sava o aplicație AI de pregătire pentru examene premiată la Olimpiada Națională de Creație și Inovație Digitală și un simulator de bursă care a luat Premiul I la Concursul Național CGame.
 
 ## Proiecte
 
@@ -8,6 +8,11 @@ Construiesc software care rulează în lumea reală: un robot FTC care își gă
 Aplicație AI de pregătire pentru examenele internaționale de limbă (Cambridge, IELTS, TOEFL, DELE, DELF/DALF, Goethe). **Premiată la Olimpiada Națională de Creație și Inovație Digitală.**
 Generează exerciții, corectează eseuri și vorbire după baremul oficial al fiecărui examen, face simulări complete și planuri de studiu, iar profesorii își pot gestiona clasele cu teme notate automat.
 `Next.js 15` `React 19` `TypeScript` `Supabase` `OpenRouter` `Vercel` · peste 850 de commit-uri · [nexaswork.com](https://nexaswork.com)
+
+### 🥇 [Bursa Norilor](https://github.com/balautaalex17-sudo/bursa-norilor)
+Simulator de tranzacționare pe bursă. **Premiul I la Concursul Național „CGame - Poveste și provocare”, ediția a VI-a (2026)**, organizat de Colegiul Național de Informatică „Tudor Vianu”.
+Ai 14 zile să crești un portofoliu: grafice candlestick, ordine la piață și cu limită, știri care mișcă piața, trei niveluri de dificultate și realizări deblocabile.
+`Python` `tkinter`
 
 ### 🎟️ [SavaPass](https://github.com/balautaalex17-sudo/sava-pass)
 Platforma de ticketing a clubului **Interact Sf. Sava**. Elevii văd evenimentul, plătesc online, primesc biletul cu cod QR pe email, iar la intrare echipa scanează biletul cu telefonul. Include panou de administrare, statistici, prezență și aplicări pentru membri noi.
