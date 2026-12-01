@@ -16,7 +16,7 @@ Ai 14 zile să crești un portofoliu: grafice candlestick, ordine la piață și
 
 ### 🎟️ [SavaPass](https://github.com/balautaalex17-sudo/sava-pass)
 Platforma de ticketing a clubului **Interact Sf. Sava**. Elevii văd evenimentul, plătesc online, primesc biletul cu cod QR pe email, iar la intrare echipa scanează biletul cu telefonul. Include panou de administrare, statistici, prezență și aplicări pentru membri noi.
-`Next.js 16` `Supabase (Postgres + RLS)` `Stripe` `Resend` · coduri QR semnate HMAC · [sava-pass.vercel.app](https://sava-pass.vercel.app)
+`Next.js 16` `Supabase (Postgres + RLS)` `Stripe` `Resend` · coduri QR semnate HMAC · [interactsfsava.com](https://www.interactsfsava.com)
 
 ### 🤖 [Hive Ball Search (FTC)](https://github.com/balautaalex17-sudo/autosearch)
 Sunt în **echipa de robotică FTC** și am scris autonomia de căutare a mingii: robotul se rotește, detectează mingea de culoarea aleasă cu o rețea neuronală pe camera Limelight 3A, îi calculează poziția pe teren și merge la ea folosind odometria goBILDA Pinpoint.
